@@ -1,1 +1,2 @@
-[LinkedIn](https://www.linkedin.com/in/jeromesc/)
+Contact Me
+* [LinkedIn](https://www.linkedin.com/in/jeromesc/)
