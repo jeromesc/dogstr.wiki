@@ -2,4 +2,5 @@
 
 ## Content
 
-First, have a look at this first section to understand [[the motivation|Overall-Process]] behind the project then 
+Understand [[the motivation|Overall-Process]] behind the project
+Familiarize yourself with the innovation methodology used
